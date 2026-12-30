@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "94.86%",
     "time": 760,
-    "timeDay": 1118,
+    "timeDay": 0,
     "timeWeek": 1050,
-    "timeMonth": 694,
-    "timeYear": 751,
+    "timeMonth": 699,
+    "timeYear": 750,
     "dailyMinutesDown": {
       "2026-01-18": 11,
       "2026-01-21": 9,
@@ -57,7 +57,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.pathwar.land.ico",
     "slug": "api-pathwar-land",
     "status": "down",
-    "uptime": "25.24%",
+    "uptime": "25.23%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -68,7 +68,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 32,
+      "2026-12-30": 28,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -431,8 +432,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -441,18 +441,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/id.pathwar.land.ico",
     "slug": "id-pathwar-land",
     "status": "down",
-    "uptime": "69.09%",
+    "uptime": "69.05%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 922,
-    "timeDay": 19699,
+    "timeDay": 0,
     "timeWeek": 19635,
-    "timeMonth": 11442,
-    "timeYear": 1083,
+    "timeMonth": 12068,
+    "timeYear": 1085,
     "dailyMinutesDown": {
-      "2026-12-29": 32,
+      "2026-12-30": 28,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -815,8 +816,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -825,7 +825,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/api-dev.pathwar.land.ico",
     "slug": "api-dev-pathwar-land",
     "status": "down",
-    "uptime": "39.58%",
+    "uptime": "39.56%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -836,7 +836,8 @@
     "timeMonth": 0,
     "timeYear": 508,
     "dailyMinutesDown": {
-      "2026-12-29": 32,
+      "2026-12-30": 28,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -1199,8 +1200,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -1215,9 +1215,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "94.88%",
     "time": 429,
-    "timeDay": 431,
+    "timeDay": 0,
     "timeWeek": 437,
-    "timeMonth": 439,
+    "timeMonth": 433,
     "timeYear": 482,
     "dailyMinutesDown": {
       "2026-01-18": 11,
@@ -1255,11 +1255,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "fr1-pathwar-net",
     "status": "down",
-    "uptime": "92.18%",
+    "uptime": "92.13%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "58.88%",
+    "uptimeYear": "58.60%",
     "time": 115,
     "timeDay": 0,
     "timeWeek": 0,
@@ -1268,7 +1268,8 @@
     "dailyMinutesDown": {
       "2026-02-11": 209,
       "2026-06-09": 71,
-      "2026-12-29": 33,
+      "2026-12-30": 28,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -1430,10 +1431,10 @@
     "uptime": "94.16%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "65.78%",
+    "uptimeMonth": "69.05%",
     "uptimeYear": "69.74%",
     "time": 116,
-    "timeDay": 135,
+    "timeDay": 0,
     "timeWeek": 126,
     "timeMonth": 124,
     "timeYear": 115,
